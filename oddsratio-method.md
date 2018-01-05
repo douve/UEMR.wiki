@@ -1,0 +1,1 @@
+Here we have information about how, when and why to use oddsratio in certain analysis
